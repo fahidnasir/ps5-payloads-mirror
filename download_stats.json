@@ -626,5 +626,9 @@
   "orbit-store_v1.9.6.elf": {
     "download_count": 0,
     "deleted_at": "2026-11-24"
+  },
+  "ps5debug-NG_1.3.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-11-30"
   }
 }

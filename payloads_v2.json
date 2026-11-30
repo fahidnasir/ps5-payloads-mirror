@@ -3,6 +3,23 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5debug-NG",
+      "filename": "ps5debug-NG_1.3.3.elf",
+      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf",
+      "source": "https://github.com/OpenSourcereR-dev/ps5debug-NG/releases",
+      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
+      "last_update": "2026-11-29",
+      "version": "1.3.3",
+      "category": "Debugging & Development",
+      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
+      "author": "OpenSourcereR-dev",
+      "release_notes": "## If you use ps5debug-NG, please star ⭐ the repo. It's free of charge and only takes a moment. :)\n\n### 🛠️ Fixes\n\n- **Detach now clears hardware breakpoints and watchpoints on a running game** (#23). Detach decided whether to clear the debug registers from a probe that the kernel rejects while the target is running, so detaching from a running game could leave armed hardware breakpoints and watchpoints on its threads. Every live detach now stops the target if needed, clears DR0-DR7 on every thread and then detaches.\n- **Fixed a SceShellCore crash when a client reattaches right after disconnecting.** A client slot could be handed to a new connection while the previous one was still being torn down. Slots now stay reserved until cleanup has finished, and slot allocation and release are serialized. Thread enumeration also keeps the kernel's error code across the internal credential switch and validates the thread count it gets back.\n- **A failed thread-info lookup no longer ends the debug session** (#30). If a thread exited between the thread list and a `CMD_DEBUG_THREAD_INFO` request, the server answered `CMD_ERROR` and then dropped the connection, which tore down the debug session and its callback channel. It now answers `CMD_ERROR` and keeps the connection.",
+      "details_url": "https://raw.githubusercontent.com/Pharaoh2k/ps5debug-NG/master/README.md",
+      "id": "ps5debug-ng"
+    },
+    {
       "name": "orbit-store",
       "filename": "orbit-store_v1.9.7.elf",
       "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-store_v1.9.7.elf",
@@ -171,23 +188,6 @@
       "release_notes": "Firmware coverage, a PKG installer that takes links, and a download queue that\nstops hiding what it is doing.\n\n## PKG Installer\n\n**Install from a link.** Paste URLs one per line, or give it the address of a\npage that lists them — an archive.org item, an open directory index, anything\nthat is just anchors — and the console reads that page and hands back the .pkg\nlinks to pick from. Doing the fetch on the console also sidesteps the CORS\nrefusals a browser would hit. Links go on a queue with a single worker, since\ninstalls serialise down there anyway; it reports per-item state and refuses\nduplicates that are still pending.\n\n## Firmware coverage\n\nEvery payload is rebuilt against the current SDK, so all of them now carry the\nfull 3.00–13.60 dispatch. zftpd was the one that mattered: it stopped at 10.60\nand was reachable from the FTP daemon switch. The firmware check that catches\nthis now also runs on the argv spawn path, which was skipping it.\n\nThe ShellCore PPR patch gains tables for **6.50** and **10.60**, taking it to 50\nof 51 firmwares — only 9.05 is missing, and no image for it exists to derive one\nfrom. Both new tables were carried over from neighbouring firmwares rather than\nread off a console; `tools/verify-firmware-tables.py` checks every table against\na real firmware image and all 51 pass, 561 sites, nothing failing. The same tool\nverifies kmonitor's kernel offsets against decrypted kernels — 51 of 52.\n\n**The patcher now looks before it writes.** Each entry replaces a specific\ninstruction, and nothing checked that the instruction was there; an offset that\ndid not describe the running build was written anyway. Anything unexpected is\nskipped now, which is also what makes a derived table safe to ship.",
       "id": "elf-arsenal",
       "icon_key": "abdb47ef7e7e8e6464d74f35c98d5e4fc7b2221d478e3911d1658ccd7f2f77a3"
-    },
-    {
-      "name": "ps5debug-NG",
-      "filename": "ps5debug-NG_1.3.2.elf",
-      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.2.elf",
-      "source": "https://github.com/OpenSourcereR-dev/ps5debug-NG/releases",
-      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
-      "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore.",
-      "last_update": "2026-09-23",
-      "version": "1.3.2",
-      "category": "Debugging & Development",
-      "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
-      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
-      "author": "OpenSourcereR-dev",
-      "release_notes": "# ps5debug-NG v1.3.2\n\nv1.3.0 was the big feature release. **v1.3.2 is the correctness and reliability release** that follows it: writes now prove they landed, three separate session-killing bugs are fixed, a scan comparator that silently returned wrong results is repaired, and firmware support extends through **FW 13.60**.\n\nThere was no separate v1.3.1 download, so **this release also contains everything from v1.3.1** (Turbo Scan cancel).\n\n---\n\n### ⚠️ Read this first: writes are now verified, and that changes what you see\n\nProcess writes used to report success as soon as the write was handed off. They are now **read back and compared before success is reported**, so a write that silently did nothing now correctly reports a failure.\n\n**If you are a client developer:** a write that previously appeared to succeed may now return `CMD_ERROR`. That is the bug surfacing, not a new bug. Servers advertise **capability level `1.1`** so clients can detect the behaviour.\n\n- `CMD_PROC_WRITE` returns terminal `CMD_ERROR` on write or verification failure.\n- Write-multi returns **typed per-entry status codes** (invalid / DMAP / verify / mdbg) so you can tell exactly which entries failed and why, instead of losing the detail in one aggregate result.\n- A proven DMAP mismatch no longer quietly falls through to the mdbg path.\n- **Caveat:** a transfer whose start address ends in `0xFF` backs up one byte to keep the write aligned. That adjacent-byte read-modify-write is not atomic, so it needs a **stable or suspended target** to be safe.\n\n---\n\n### 🛠️ Session-killing bugs fixed\n\n- **Fixed a debug session wedge that required a console reboot.** Toggling a trainer patch while the target was stopped at a breakpoint could deadlock the sole debug worker: an RPC stop was issued against a process the debugger already held ptrace-stopped, so the wait never returned, the worker died, and every reattach afterwards failed (clients reported \"Process not connected\" / already-debugging) until the console was restarted.\n- **Fixed a crash…",
-      "details_url": "https://raw.githubusercontent.com/Pharaoh2k/ps5debug-NG/master/README.md",
-      "id": "ps5debug-ng"
     },
     {
       "name": "apr-emu-updater",
