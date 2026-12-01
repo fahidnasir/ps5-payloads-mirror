@@ -3,6 +3,24 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "RecompStore",
+      "source": "https://github.com/elripalda/RecompStore/releases",
+      "asset_pattern": "RecompStore-Installer\\.elf$",
+      "description": "Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps and tools.",
+      "category": "Game Stores & Downloaders",
+      "author": "elripalda",
+      "version": "v3.0.0",
+      "filename": "RecompStore_v3.0.0.elf",
+      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/RecompStore_v3.0.0.elf",
+      "source_direct": "https://github.com/elripalda/RecompStore/releases/download/v3.0.0/RecompStore-Installer.elf",
+      "last_update": "2026-11-30",
+      "checksum": "daa791f5cec0db4f259f30f5d8f951619deaf029acf5a656c1786d8427b35345",
+      "release_notes": "## RecompStore 3.0\n\nA new look, and a store that keeps itself fresh.\n\n### ✨ Discover\n- **A new slider up top.** It shows what's trending this week, what's new, what just got updated and what's top of the charts, and it changes by itself as things move. Each slide says why it's there and has an Install button.\n- **Trending this week.** A ranked row right under the categories, with a **New** flag on the newest arrivals.\n- **More on every screen.** Tiles are a little smaller, eight to a row, so the slider, the categories and the whole Trending row fit on the first screen. The Library and My Apps fit more too.\n\n### 🔍 Search\n- **Press R3 anywhere** (or pick the magnifier at the top right) for a full-screen search.\n- With nothing typed, it shows what's popular. Start typing and the best matches come first.\n- Filter by Games, Emulators, Apps or Tools with L1 and R1. Each filter shows how many results it has.\n\n### 🧩 Payloads\n- **Some listings are now payloads:** one file that runs through your payload loader. Install it once, then press **Send** to run it any time. The store stays open.\n- A payload made for one game says which game it's for on its page.\n\n### 💨 Smoother and faster\n- Animations no longer jump when the PS5 is busy, so opening a game's page stays smooth.\n- The store skips downloading its list when nothing has changed, so it starts faster.\n- A game's page no longer has a scroll line on its right panel.\n\nSomething not working right? Send your logs from the app's page in RecompStore. Every log helps.\n\n## Installing\nUpdate from inside the store, or send **RecompStore-Installer.elf** with your payload sender.",
+      "details_url": "https://raw.githubusercontent.com/elripalda/RecompStore/main/README.md",
+      "id": "recompstore",
+      "icon_key": "ef332f86e02ce9fb65652bd38e7b61d571c3483fc91250d479952dbc7dd52d86"
+    },
+    {
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_1.3.3.elf",
       "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf",
@@ -89,24 +107,6 @@
       "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md",
       "id": "shadowmountplus-beta",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "name": "RecompStore",
-      "source": "https://github.com/elripalda/RecompStore/releases",
-      "asset_pattern": "RecompStore-Installer\\.elf$",
-      "description": "Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps and tools.",
-      "category": "Game Stores & Downloaders",
-      "author": "elripalda",
-      "version": "v2.7.4",
-      "filename": "RecompStore_v2.7.4.elf",
-      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/RecompStore_v2.7.4.elf",
-      "source_direct": "https://github.com/elripalda/RecompStore/releases/download/v2.7.4/RecompStore-Installer.elf",
-      "last_update": "2026-10-30",
-      "checksum": "3a20194226cf5e1ee66a5a67d81610c1ac9bf82deee7b791c752d0e7d6202d5c",
-      "release_notes": "## RecompStore 2.7.4\n\n- Setting up a game is faster: disc images on the same drive as the game are moved into place instead of copied, so it takes a second and doesn't need room for a second copy. Files from another drive, like a USB stick, are still copied.\n- Game pages with lots of files to set up now fit their panel. It scrolls to whatever you're on, with a scroll bar on its edge.\n\nSomething not working right? Send your logs from the app's page in RecompStore. Every log helps.\n\n## Installing\nUpdate from inside the store, or send RecompStore-Installer.elf with your payload sender.",
-      "details_url": "https://raw.githubusercontent.com/elripalda/RecompStore/main/README.md",
-      "id": "recompstore",
-      "icon_key": "ef332f86e02ce9fb65652bd38e7b61d571c3483fc91250d479952dbc7dd52d86"
     },
     {
       "name": "blackbox",

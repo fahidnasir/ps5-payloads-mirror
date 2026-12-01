@@ -630,5 +630,9 @@
   "ps5debug-NG_1.3.2.elf": {
     "download_count": 0,
     "deleted_at": "2026-11-30"
+  },
+  "RecompStore_v2.7.4.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-01"
   }
 }
