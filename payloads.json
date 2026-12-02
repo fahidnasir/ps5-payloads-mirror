@@ -3,6 +3,24 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "onionHEN-beta",
+      "filename": "onionHEN-beta_nightly-2026-12-02.elf",
+      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN-beta_nightly-2026-12-02.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf",
+      "prerelease": true,
+      "description": "OnionHEN (Beta/pre-release channel.)",
+      "last_update": "2026-12-02",
+      "version": "nightly-2026-12-02",
+      "category": "System & Jailbreak",
+      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155",
+      "author": "aydencharles",
+      "release_notes": "Automated **Release** build of `main` for **2026-12-02** at [`e04927e`](https://github.com/aydencharles/onionHEN/commit/e04927ed7fef768931571a1c5c56b4927b087f96), built 2026-12-02 13:17 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since v0.9.0: [`v0.9.0...e04927e`](https://github.com/aydencharles/onionHEN/compare/v0.9.0...e04927ed7fef768931571a1c5c56b4927b087f96)\n- `OnionHEN.elf` SHA-256: `d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155`",
+      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
+      "id": "onionhen-beta",
+      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
+    },
+    {
       "name": "RecompStore",
       "source": "https://github.com/elripalda/RecompStore/releases",
       "asset_pattern": "RecompStore-Installer\\.elf$",
@@ -70,24 +88,6 @@
       "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md",
       "id": "prosperomgr",
       "icon_key": "cd5e7d7e5060bdb039975dae43a41c2790eb2681424495052c6348876d71f8f9"
-    },
-    {
-      "name": "onionHEN-beta",
-      "filename": "onionHEN-beta_nightly.elf",
-      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN-beta_nightly.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly/OnionHEN.elf",
-      "prerelease": true,
-      "description": "OnionHEN (Beta/pre-release channel.)",
-      "last_update": "2026-11-12",
-      "version": "nightly",
-      "category": "System & Jailbreak",
-      "checksum": "d0620cc430c10ac2bc7776bd10265742075c7b782b5c8c3fd05cf46e752ed49e",
-      "author": "aydencharles",
-      "release_notes": "Automated **Release** build of `main` at [`39683d3`](https://github.com/aydencharles/onionHEN/commit/39683d33b43296df2701cd824204526e3d16e375), built 2026-11-12 04:24 UTC.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since v0.9.0: [`v0.9.0...39683d3`](https://github.com/aydencharles/onionHEN/compare/v0.9.0...39683d33b43296df2701cd824204526e3d16e375)\n- `OnionHEN.elf` SHA-256: `d0620cc430c10ac2bc7776bd10265742075c7b782b5c8c3fd05cf46e752ed49e`",
-      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md",
-      "id": "onionhen-beta",
-      "icon_key": "9c0353458e7f31df4fe6c588f15dbac7df982893b87cf9f84b472487e61a4576"
     },
     {
       "name": "ShadowMountPlus-beta",
