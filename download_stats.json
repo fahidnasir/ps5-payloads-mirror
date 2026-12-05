@@ -642,5 +642,9 @@
   "onionHEN-beta_nightly-2026-12-02.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-03"
+  },
+  "onionHEN-beta_v1.0.0-beta2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-05"
   }
 }
