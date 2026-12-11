@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **onionHEN-beta** | `v1.0.0-beta4` | OnionHEN (Beta/pre-release channel.) | `2026-12-09` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN-beta_v1.0.0-beta4.elf) |
+| **onionHEN-beta** | `v1.0.0-beta6` | OnionHEN (Beta/pre-release channel.) | `2026-12-11` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN-beta_v1.0.0-beta6.elf) |
 | **RecompStore** | `v3.0.0` | Homebrew app store for jailbroken PS5: installs and updates recompiled game ports, emulators, apps and tools. | `2026-11-30` | [Source](https://github.com/elripalda/RecompStore/releases) | [Download](https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/RecompStore_v3.0.0.elf) |
 | **ps5debug-NG** | `1.3.3` | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. | `2026-11-29` | [Source](https://github.com/OpenSourcereR-dev/ps5debug-NG/releases) | [Download](https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.3.elf) |
 | **orbit-store** | `v1.9.7` | Download manager with resumable downloads, a native TV app and phone controls. | `2026-11-23` | [Source](https://github.com/saawant12/orbit-store-ps5/releases) | [Download](https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/orbit-store_v1.9.7.elf) |
