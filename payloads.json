@@ -3,6 +3,25 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ShadowMountPlus-beta",
+      "filename": "ShadowMountPlus-beta_1.7beta13.elf",
+      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus-beta_1.7beta13.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
+      "prerelease": true,
+      "extract_file": "shadowmountplus.elf",
+      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles. (Beta/pre-release channel.)",
+      "last_update": "2026-12-22",
+      "version": "1.7beta13",
+      "category": "Utilities & Tools",
+      "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb",
+      "author": "drakmor",
+      "release_notes": "## What's Changed\n* Support FW 14.00-14.42\n* Fix Spanish traslation. by @aIA78 in https://github.com/drakmor/ShadowMountPlus/pull/211\n* Fix Brazilian Portuguese translation by @pristmc-code in https://github.com/drakmor/ShadowMountPlus/pull/220\n* Fix pl_PL translation by @m-stefanski in https://github.com/drakmor/ShadowMountPlus/pull/250\n\n**Full Changelog**: https://github.com/drakmor/ShadowMountPlus/compare/1.7beta12...1.7beta13",
+      "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md",
+      "id": "shadowmountplus-beta",
+      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
+    },
+    {
       "name": "onionHEN-beta",
       "filename": "onionHEN-beta_v1.0.0-beta9.elf",
       "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN-beta_v1.0.0-beta9.elf",
@@ -88,25 +107,6 @@
       "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md",
       "id": "prosperomgr",
       "icon_key": "cd5e7d7e5060bdb039975dae43a41c2790eb2681424495052c6348876d71f8f9"
-    },
-    {
-      "name": "ShadowMountPlus-beta",
-      "filename": "ShadowMountPlus-beta_1.7beta12.elf",
-      "url": "https://github.com/fahidnasir/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus-beta_1.7beta12.elf",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
-      "prerelease": true,
-      "extract_file": "shadowmountplus.elf",
-      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles. (Beta/pre-release channel.)",
-      "last_update": "2026-11-08",
-      "version": "1.7beta12",
-      "category": "Utilities & Tools",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "author": "drakmor",
-      "release_notes": "- Introduced configuration format v2, with separate config.ini and profiles.ini, automatic migration, and runtime reloads.\n- Improved mount and launch recovery, including safer cleanup of sandbox layers and handling for M.2 storage.\n- Made library scans more resilient to inaccessible folders and source changes.\n- Improved metadata and filename handling for PS4 trophies, sce_sys files, and dynamic libraries.\n- Added browser back navigation, an option to disable startup library notifications, and better support for long image mount paths.\n\n**Full Changelog**: https://github.com/drakmor/ShadowMountPlus/compare/1.7beta11...1.7beta12",
-      "details_url": "https://raw.githubusercontent.com/drakmor/ShadowMountPlus/1.7/README.md",
-      "id": "shadowmountplus-beta",
-      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     },
     {
       "name": "blackbox",
