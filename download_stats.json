@@ -674,5 +674,13 @@
   "ShadowMountPlus-beta_1.7beta12.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-23"
+  },
+  "RecompStore_v3.0.0.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-24"
+  },
+  "ShadowMountPlus-beta_1.7beta13.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-24"
   }
 }
